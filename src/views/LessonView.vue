@@ -32,7 +32,7 @@ watch(lesson, (value) => {
       <ul v-else-if="block.type === 'ul'">
         <li v-for="item in block.items" :key="item"><RichText :text="item" /></li>
       </ul>
-      <CodeBlock v-else-if="block.type === 'code'" :code="block.text" :language="block.language" />
+      <CodeBlock v-else-if="block.type === 'code'" :code="block.code ?? block.text" :language="block.language" />
     </template>
     <div class="sources">
       <h2>Sources</h2>

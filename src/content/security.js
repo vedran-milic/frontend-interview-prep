@@ -51,7 +51,12 @@ export const securityModule = {
       title: "CSRF and session cookies",
       blocks: [
         { type: "p", text: "Cross-site request forgery makes the user's browser send a request to your site from another site. The browser attaches your cookies, so the request looks authenticated." },
-        { type: "p", text: "Defenses: a synchronizer token the server checks on state-changing requests, or a custom request header for APIs, which another site cannot set on a simple cross-site request. `SameSite` cookies help, but OWASP treats them as defense in depth, not a replacement." },
+        { type: "h", text: "Defenses" },
+        { type: "ul", items: [
+          "A synchronizer token: the server issues a secret value and checks it on every state-changing request. Another site cannot read it, so its forged request cannot include it.",
+          "A custom request header, for APIs. Another site cannot add a custom header to a simple cross-site request.",
+          "`SameSite` cookies help, but OWASP treats them as defense in depth, not a replacement for the two above.",
+        ] },
         { type: "h", text: "Cookie attributes" },
         { type: "ul", items: [
           "`HttpOnly`: not readable from JavaScript, so XSS cannot steal it.",
