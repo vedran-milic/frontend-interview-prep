@@ -18,6 +18,10 @@ Other pages:
 
 Progress stays in this browser's localStorage under `interview-prep-progress`, with one quiz in progress per module and level.
 
+## License
+
+Copyright (c) 2026 Vedran Milic. Released under the [MIT License](LICENSE).
+
 ## Run
 
 ```powershell
