@@ -29,7 +29,7 @@ button.primary, .button.primary { background: var(--ink); color: white; border-c
 .complete { color: var(--good); font-weight: 650; }
 .lesson-list { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
 .lesson-list a { display: flex; justify-content: space-between; gap: 1rem; }
-.actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; justify-content: space-between; }
 .reading { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.25rem; }
 .reading p, .reading li { line-height: 1.55; }
 .reading h2 { font-size: 1.2rem; }

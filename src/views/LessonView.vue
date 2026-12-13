@@ -39,9 +39,9 @@ watch(lesson, (value) => {
       <a v-for="source in lesson.sources" :key="source.url" :href="source.url" target="_blank" rel="noreferrer">{{ source.title }}</a>
     </div>
     <div class="actions">
+      <router-link class="button" :to="`/modules/${module.id}`">Back to module</router-link>
       <router-link v-if="nextLesson" class="button primary" :to="`/modules/${module.id}/lessons/${nextLesson.id}`">Next lesson</router-link>
       <router-link v-else class="button primary" :to="`/modules/${module.id}/quiz?level=${level}&from=${lesson.id}`">Take the {{ levelLabel(level).toLowerCase() }} quiz</router-link>
-      <router-link class="button" :to="`/modules/${module.id}`">Back to module</router-link>
     </div>
   </article>
   <p v-else>That lesson is not on this track.</p>
