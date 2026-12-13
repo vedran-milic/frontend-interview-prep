@@ -29,6 +29,16 @@ npm install
 npm run dev
 ```
 
+## GitHub Pages
+
+The site deploys from `main` via [.github/workflows/pages.yml](.github/workflows/pages.yml) to:
+
+https://vedran-milic.github.io/frontend-interview-prep/
+
+In the GitHub repo, set **Settings → Pages → Source** to **GitHub Actions**. After the first successful workflow run, the site is live. Deep links work because the build copies `index.html` to `404.html`.
+
+Local `npm run dev` still serves from `/`. The Pages base path is applied only when `GITHUB_PAGES=true` during `npm run build`.
+
 ## Checks
 
 ```powershell

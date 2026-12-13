@@ -14,7 +14,7 @@ import "highlight.js/styles/github-dark.css";
 import "./styles.css";
 
 const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     { path: "/", component: HomeView },
     { path: "/search", component: SearchView },
