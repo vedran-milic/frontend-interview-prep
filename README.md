@@ -1,11 +1,11 @@
 # Interview prep
 
-A local frontend interview track for Senior, Staff, and Lead engineers. Thirteen modules are grouped on the home page:
+A local frontend interview track for Senior, Staff, and Lead engineers. Fourteen modules are grouped on the home page:
 
 - **Language:** JavaScript, TypeScript
 - **Framework:** Vue
 - **Platform:** Browser, CSS, Accessibility, Security, Caching and data
-- **Architecture:** System design, Algorithms
+- **Architecture:** System design, Software design, Algorithms
 - **Practice:** Testing, Git, Leadership
 
 Each module has lessons and a quiz of eight questions at each level. A level is passed when its latest attempt scores at least 80 percent, and a module is complete when all three levels are passed. Choices are shuffled on every attempt. From the results page you can review every question or only the ones you missed, open the lesson behind each question, and redo the quiz. A redo fills at least half the new quiz with questions you missed, when there are enough of them.

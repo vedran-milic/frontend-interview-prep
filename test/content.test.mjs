@@ -25,6 +25,7 @@ const hosts = new Set([
   "dora.dev",
   "docs.npmjs.com",
   "vite.dev",
+  "martinfowler.com",
 ]);
 const MIN_PER_LEVEL = 12;
 

@@ -2,6 +2,7 @@ import { javascriptModule } from "./javascript.js";
 import { vueModule } from "./vue.js";
 import { browserModule } from "./browser.js";
 import { systemModule } from "./system.js";
+import { designModule } from "./design.js";
 import { algorithmsModule } from "./algorithms.js";
 import { cachingModule } from "./caching.js";
 import { leadershipModule } from "./leadership.js";
@@ -18,7 +19,7 @@ export const modules = [
   javascriptModule, typescriptModule,
   vueModule,
   browserModule, cssModule, accessibilityModule, securityModule, cachingModule,
-  systemModule, algorithmsModule,
+  systemModule, designModule, algorithmsModule,
   testingModule, gitModule, leadershipModule,
 ];
 
