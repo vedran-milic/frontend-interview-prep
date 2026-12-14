@@ -70,6 +70,10 @@ label.button:focus-within { outline: 2px solid var(--accent); outline-offset: 2p
 .score { font-family: Georgia, serif; font-size: 3.5rem; margin: 0.2rem 0; }
 .history { padding-left: 1.1rem; }
 .history a { color: inherit; }
+.bank-lesson { font-size: 1.05rem; margin: 1.25rem 0 0.6rem; }
+.bank-lesson .meta { font-family: "Segoe UI", sans-serif; font-weight: 400; text-transform: none; letter-spacing: 0; }
+.bank-choices { margin: 0.8rem 0 1rem; padding-left: 1.2rem; display: grid; gap: 0.35rem; }
+.bank-choices li.good { font-weight: 650; }
 
 @media (max-width: 700px) {
   .bar { display: block; }

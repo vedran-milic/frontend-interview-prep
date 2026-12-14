@@ -6,6 +6,7 @@ import { progress } from "../store.js";
 import { LEVELS, levelLabel } from "../quiz.js";
 
 const route = useRoute();
+const isDev = import.meta.env.DEV;
 const state = ref(progress.load());
 let stop = () => {};
 onMounted(() => {
@@ -31,6 +32,9 @@ function when(iso) {
     <p class="meta">
       Each level is passed when its latest attempt is at least 80 percent.
       <span v-if="summary.complete" class="complete">All three levels passed.</span>
+    </p>
+    <p v-if="isDev" class="actions">
+      <router-link class="button" :to="`/modules/${module.id}/bank`">Browse all questions (dev)</router-link>
     </p>
     <section v-for="level in LEVELS" :key="level" class="level">
       <div class="level-head">

@@ -13,19 +13,28 @@ import BackupView from "./views/BackupView.vue";
 import "highlight.js/styles/github-dark.css";
 import "./styles.css";
 
+const routes = [
+  { path: "/", component: HomeView },
+  { path: "/search", component: SearchView },
+  { path: "/flags", component: FlagsView },
+  { path: "/backup", component: BackupView },
+  { path: "/modules/:moduleId", component: ModuleView },
+  { path: "/modules/:moduleId/lessons/:lessonId", component: LessonView },
+  { path: "/modules/:moduleId/quiz", component: QuizView },
+  { path: "/modules/:moduleId/results/:attemptId", component: ResultsView },
+  { path: "/modules/:moduleId/review/:attemptId", component: ReviewView },
+];
+
+if (import.meta.env.DEV) {
+  routes.push({
+    path: "/modules/:moduleId/bank",
+    component: () => import("./views/BankView.vue"),
+  });
+}
+
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  routes: [
-    { path: "/", component: HomeView },
-    { path: "/search", component: SearchView },
-    { path: "/flags", component: FlagsView },
-    { path: "/backup", component: BackupView },
-    { path: "/modules/:moduleId", component: ModuleView },
-    { path: "/modules/:moduleId/lessons/:lessonId", component: LessonView },
-    { path: "/modules/:moduleId/quiz", component: QuizView },
-    { path: "/modules/:moduleId/results/:attemptId", component: ResultsView },
-    { path: "/modules/:moduleId/review/:attemptId", component: ReviewView },
-  ],
+  routes,
   scrollBehavior() {
     return { top: 0 };
   },
